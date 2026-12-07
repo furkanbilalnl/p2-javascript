@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Game</title>
+    <script src="script.js" defer></script>
+</head>
+<body style=" display: flex; justify-content: center; align-items: center; padding: 20%; flex-direction: column; background-color: orange;">
+    <h1 id="title" style="display: block; color: red; font-size: 50px; font-weight: 900;">Press start to Play!</h1>
+    <button id="startbutton" style="display: block; outline: none; border: none; background-color: rgb(255, 204, 110); border-radius: 20px; padding: 10px; font-size: large; font-weight: 700;" onclick="startgame()">Start the game</button>
+    <h2 id="pizzacount" style="display: none; color: red; font-size: 50px; font-weight: 900;">Pizza Count:<span id="counter"></span>!</h2>
+    <button id="pizzabutton" onclick="addpizza()" style="display: none; outline: none; border: none; background-color: transparent; font-size: 90px; font-weight: 700;">🍕</button>
+</body>
+</html>
