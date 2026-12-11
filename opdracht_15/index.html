@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+</head>
+<body style="display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100wh; height: 100wh; margin-top: 20%;">
+    <h1 id="title">Redbull Counter</h1>
+    <p>Je hebt <span id="redbullcount">0</span> Red Bulls gedronken.</p>
+    <span style="display: flex; flex-direction: row; padding: 20px; gap: 10px;">
+    <button onclick="add()">+1 RedBull</button>
+    <button onclick="minus()">-1 Redbull</button>
+    <button onclick="reset()">Reset</button>
+</span>
+</body>
+</html>
+
+<style>
+    @keyframes blink {
+        50% { opacity: 0; }
+    }
+    .blink {
+        animation: blink 0.6s step-start infinite;
+    }
+</style>
